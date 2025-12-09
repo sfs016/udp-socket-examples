@@ -1,0 +1,17 @@
+# Compiled executables
+src/timeServer-udp
+src/timeClient-udp
+src/flightServer-udp
+src/flightClient-udp
+src/getaddrs
+
+# Object files
+*.o
+src/*.o
+common/*.o
+
+# Backup files
+*~
+src/*~
+common/*~
+
